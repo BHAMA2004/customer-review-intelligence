@@ -1,0 +1,11 @@
+review_text,sentiment,feedback_categories
+The dress is beautiful but the fabric quality is poor.,Negative,['Other']
+"I absolutely love this dress. The fabric is soft, the fit is perfect and the quality is excellent.",Positive,['Other']
+The size is too small. I want to return it because it does not fit properly.,Negative,['Other']
+"The product is good, but delivery took two weeks longer than expected.",Negative,['Other']
+Customer service was rude and would not give me a refund.,Negative,['Other']
+"Way too expensive for what you get, very disappointed.",Negative,['Other']
+"Lovely colour, I got so many compliments.",Positive,['Other']
+"It's okay, nothing special.",Negative,['Other']
+"Terrible stitching, it fell apart after one wash. Not worth the price.",Negative,['Other']
+"Perfect fit and super comfortable, will buy again!",Positive,['Other']
